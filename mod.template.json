@@ -1,0 +1,16 @@
+{
+  "_QPVersion": "1.0.0",
+  "name": "UIqolor",
+  "id": "UIqolor",
+  "author": "Mrblob86",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8_7379",
+  "description": "Recolor the Beat Saber UI by hue.",
+  "dependencies": [],
+  "modFiles": [],
+  "lateModFiles": ["libuiqolor.so"],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": []
+}
